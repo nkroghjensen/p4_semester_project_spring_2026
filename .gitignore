@@ -1,0 +1,52 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache / test cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Experiment tracking (local W&B runs)
+wandb/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Raw data (large files — keep out of git)
+*.rar
+*.7z
+*.zip
+1st_test/
+2nd_test/
+3rd_test/
+
+# Output / generated files
+output/
+figures/
+*.png
+*.jpg
+*.pdf
